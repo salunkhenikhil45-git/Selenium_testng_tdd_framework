@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml — TestNG suite configuration
+
+    Run all tests   : mvn test
+    Run one class   : mvn test -Dtest=LoginTest
+-->
+<suite name="SauceDemo-TDD-Suite" verbose="1">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="TestClass.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Products Tests">
+        <classes>
+            <class name="TestClass.ProductsTest"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Tests (End-to-End)">
+        <classes>
+            <class name="TestClass.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>

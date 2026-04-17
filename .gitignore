@@ -1,0 +1,10 @@
+target/
+test-output/screenshots/
+test-output/logs/
+test-output/*.html
+test-output/*.xml
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.wdm/
